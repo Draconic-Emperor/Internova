@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import {
-  User, FileText, Briefcase, TrendingUp, Award, Target,
+  FileText, Briefcase, TrendingUp, Award, Target,
   CheckCircle, Clock, Eye, Star
 } from 'lucide-react'
 import { Card, CardContent, CardHeader } from '@/components/ui/Card'
